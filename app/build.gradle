@@ -1,0 +1,2 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android { namespace 'local.musicapp'; compileSdk 35; defaultConfig { applicationId 'local.musicapp'; minSdk 26; targetSdk 34; versionCode 1; versionName '0.2' } }
